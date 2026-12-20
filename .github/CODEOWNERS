@@ -1,0 +1,4 @@
+# The pin is the project's trust boundary: the one who merges a change here reads it as code.
+/.github/workflows/hive.yml @biaphotoparis
+/.github/workflows/watchdog.yml @biaphotoparis
+/.github/workflows/judge-check.yml @biaphotoparis

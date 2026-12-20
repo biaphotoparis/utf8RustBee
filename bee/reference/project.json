@@ -1,0 +1,39 @@
+{
+  "image": "rust",
+  "reference": [
+    "reference",
+    "harness/c",
+    "bee/reference"
+  ],
+  "skeleton": [
+    "port/src/lib.rs",
+    "harness/rust",
+    "bee/reference/build-unit"
+  ],
+  "units": {
+    "validate": {
+      "files": ["port/src/validate.rs"],
+      "blank": ["port/blank.rs"],
+      "cases": 3000, "case_bytes": 64, "answer_bytes": 1, "refuses": false
+    },
+    "decode": {
+      "files": ["port/src/decode.rs"],
+      "blank": ["port/blank.rs"],
+      "cases": 3000, "case_bytes": 8, "answer_bytes": 12, "refuses": true
+    },
+    "decode_all": {
+      "files": ["port/src/decode_all.rs"],
+      "blank": ["port/blank.rs"],
+      "cases": 3000, "case_bytes": 64, "answer_bytes": 260, "refuses": false
+    }
+  },
+  "variants": 3,
+  "runs": 2,
+  "build_seconds": 120,
+  "run_seconds": 20,
+  "reference_seconds": 120,
+  "memory_mb": 1024,
+  "build_processes": 128,
+  "output_mb": 64,
+  "unit_bytes": 65536
+}
