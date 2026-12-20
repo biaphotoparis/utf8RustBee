@@ -32,6 +32,14 @@ judge has no unit for.**
 3. Nothing else is planned: the original is 68 lines, and this project is first a trial of the hive on a very small
    original. A later direction, if the architect wants one, is theirs to write here.
 
+## Opened without `hive measure`
+
+The project opens without a local measure of the judge's times (`hive measure` needs the administrator's rights to
+mount memory file systems, which the architect's machine does not give without a password). Its goals are all
+« correct »: there is no step to measure. The judge's bounds are the manifest's, which fit the time a judgement is given
+(1730 s of 2280 s, in the worst case: the doctor's `judge` line). The first runs on GitHub show the real times: a
+refusal for time, or a judgement near its time, is the sign to raise a bound. To be measured once it can be run.
+
 ## Never a task
 
 - A task on a protected path (`hive/project.json`'s `protected`), or a goal other than « correct » with the option
